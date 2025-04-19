@@ -74,7 +74,7 @@ MAILERSEND_API_KEY
 **Managed with pgAdmin**
 
 Key Tables:  
-users, properties, user_properties, inflation  
+properties, user_properties, inflation  
 groups, group_messages, users  
 Custom SQL functions for favouriting  
 
