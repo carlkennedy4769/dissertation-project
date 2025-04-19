@@ -1,0 +1,433 @@
+Extracting commits by 40334034 from merge branches:
+
+
+==========================================
+MERGE: 0c91662bec97ffa125d26b977beb77fd27736f67 - 2025-04-05 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+a13c1df - 2025-04-03 - addition of testing for cypress and test js scripts
+4aac1c9 - 2025-03-24 - Bug fixes: favouriting from property list, resizing of structures dropdown, putting in header background colour to property page, letter colouring change for propertyPage
+
+Files changed in this merge:
+a13c1df - 2025-04-03
+backend/cypress.config.js
+backend/cypress/e2e/1-getting-started/todo.cy.js
+backend/cypress/e2e/2-advanced-examples/actions.cy.js
+backend/cypress/e2e/2-advanced-examples/aliasing.cy.js
+backend/cypress/e2e/2-advanced-examples/assertions.cy.js
+backend/cypress/e2e/2-advanced-examples/connectors.cy.js
+backend/cypress/e2e/2-advanced-examples/cookies.cy.js
+backend/cypress/e2e/2-advanced-examples/cypress_api.cy.js
+backend/cypress/e2e/2-advanced-examples/files.cy.js
+backend/cypress/e2e/2-advanced-examples/location.cy.js
+backend/cypress/e2e/2-advanced-examples/misc.cy.js
+backend/cypress/e2e/2-advanced-examples/navigation.cy.js
+backend/cypress/e2e/2-advanced-examples/network_requests.cy.js
+backend/cypress/e2e/2-advanced-examples/querying.cy.js
+backend/cypress/e2e/2-advanced-examples/spies_stubs_clocks.cy.js
+backend/cypress/e2e/2-advanced-examples/storage.cy.js
+backend/cypress/e2e/2-advanced-examples/traversal.cy.js
+backend/cypress/e2e/2-advanced-examples/utilities.cy.js
+backend/cypress/e2e/2-advanced-examples/viewport.cy.js
+backend/cypress/e2e/2-advanced-examples/waiting.cy.js
+backend/cypress/e2e/2-advanced-examples/window.cy.js
+backend/cypress/fixtures/example.json
+backend/cypress/support/commands.js
+backend/cypress/support/e2e.js
+epc-dashboard/cypress/e2e/customAlgorithmTest.cy.js
+epc-dashboard/cypress/e2e/homePageTestCarousel.cy.js
+epc-dashboard/cypress/e2e/propertyCardTest.cy.js
+epc-dashboard/cypress/e2e/propertyContextTest.cy.js
+epc-dashboard/package-lock.json
+epc-dashboard/package.json
+epc-dashboard/src/Components/utils/tests/propertyContext.test.js
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.css
+
+4aac1c9 - 2025-03-24
+epc-dashboard/src/Components/propertyPage/EPCFullTable/PropertyStructureInfo.css
+epc-dashboard/src/Components/propertyPage/PropertyPage.css
+epc-dashboard/src/Components/propertyPage/PropertyPage.js
+epc-dashboard/src/propertySearch/PropertyList.js
+
+
+==========================================
+MERGE: 78a9f4881f3db3e4ab3394e17bd876d9857ebb9e - 2025-03-22 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+6fc0975 - 2025-03-22 - Revert changes to estimated costs
+93aaff4 - 2025-03-21 - Changes to propertyPage and general styling changes
+
+Files changed in this merge:
+6fc0975 - 2025-03-22
+epc-dashboard/src/Components/subDropdowns/EstimatedCosts.js
+
+93aaff4 - 2025-03-21
+epc-dashboard/src/App.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/CostComparisonGraph.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/CostComparisonGraph.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EnergyInfo.module.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EnergyInformation.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/ProgressMeter.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/PropertyStructureInfo.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/PropertyStructureInfo.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/RankingCard.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/RankingCard.module.css
+epc-dashboard/src/Components/propertyPage/PropertyPage.js
+epc-dashboard/src/Components/subDropdowns/EstimatedCosts.js
+epc-dashboard/src/FAQ/GlossaryPage.css
+epc-dashboard/src/homePage/PropertyCard.css
+epc-dashboard/src/propertySearch/PropertyList.css
+
+
+==========================================
+MERGE: 905fb90cf54efd4b97988d92249af93bb98a0953 - 2025-03-13 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+affc5df - 2025-03-13 - Changes made to favouritePage to stop the error of continuously calling getFavourites() method
+28ee2b6 - 2025-03-12 - changes to custom algorithm
+f27f958 - 2025-03-11 - made changes to homepage searchbar, EPC section, and added carousel
+
+Files changed in this merge:
+affc5df - 2025-03-13
+epc-dashboard/src/Components/FavouritePage.js
+epc-dashboard/src/Components/utils/favouriteContext.js
+
+28ee2b6 - 2025-03-12
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.css
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.js
+epc-dashboard/src/homePage/HomePage.css
+package-lock.json
+package.json
+
+f27f958 - 2025-03-11
+epc-dashboard/src/Components/propertyPage/StreetView.css
+epc-dashboard/src/FAQ/GlossaryPage.css
+epc-dashboard/src/assets/EPC-graph.jpg
+epc-dashboard/src/homePage/EPCSection.css
+epc-dashboard/src/homePage/EPCSection.js
+epc-dashboard/src/homePage/HomePage.css
+epc-dashboard/src/homePage/HomePage.js
+epc-dashboard/src/homePage/PropertyCarousel.css
+epc-dashboard/src/homePage/PropertyCarousel.js
+epc-dashboard/src/locales/translations_homepage.js
+package-lock.json
+package.json
+
+
+==========================================
+MERGE: 29ebff813c00bcfd7392d4a1eec22e25f8c7d9fa - 2025-03-10 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+
+
+Files changed in this merge:
+
+
+==========================================
+MERGE: c0067f2535c4786524098e01579e49beffe8898e - 2025-03-10 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+e635bf6 - 2025-03-10 - Changes made to propertyCard
+ec467a8 - 2025-03-09 - complete custom algorithm
+
+Files changed in this merge:
+e635bf6 - 2025-03-10
+backend/Service/propertyService.py
+epc-dashboard/src/Components/FavouritePage.js
+epc-dashboard/src/Components/propertyPage/StreetView.css
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.js
+epc-dashboard/src/homePage/HomePage.css
+epc-dashboard/src/homePage/HomePage.js
+epc-dashboard/src/homePage/PropertyCard.css
+epc-dashboard/src/homePage/PropertyCard.js
+epc-dashboard/src/homePage/StreetViewComponent.js
+epc-dashboard/src/homePage/TopRatedPropertyCard.css
+epc-dashboard/src/homePage/TopRatedPropertyCard.js
+epc-dashboard/src/propertySearch/FavouriteStar.css
+epc-dashboard/src/propertySearch/PropertyList.js
+
+ec467a8 - 2025-03-09
+backend/Repository/propertyRepo.py
+backend/Service/propertyService.py
+epc-dashboard/src/assets/Universities/birmingham-city-university.jpg
+epc-dashboard/src/assets/Universities/leeds-beckett-university.jpg
+epc-dashboard/src/assets/Universities/liverpool-hope-university.jpg
+epc-dashboard/src/assets/Universities/liverpool-john-moores-university.jpg
+epc-dashboard/src/assets/Universities/manchester-metropolitan-university.jpg
+epc-dashboard/src/assets/Universities/newcastle-university.jpg
+epc-dashboard/src/assets/Universities/northumbria-university.jpg
+epc-dashboard/src/assets/Universities/sheffield-hallam-university.jpg
+epc-dashboard/src/assets/Universities/sheffield-of-university.jpg
+epc-dashboard/src/assets/Universities/solent-university-southampton.jpg
+epc-dashboard/src/assets/Universities/southampton-business-school.jpg
+epc-dashboard/src/assets/Universities/university-of-birmingham.jpg
+epc-dashboard/src/assets/Universities/university-of-brighton.jpg
+epc-dashboard/src/assets/Universities/university-of-bristol.jpg
+epc-dashboard/src/assets/Universities/university-of-leeds.jpg
+epc-dashboard/src/assets/Universities/university-of-liverpool.jpg
+epc-dashboard/src/assets/Universities/university-of-manchester.jpg
+epc-dashboard/src/assets/Universities/university-of-southampton.jpg
+epc-dashboard/src/assets/Universities/university-of-sussex.jpg
+epc-dashboard/src/assets/Universities/uwe-bristol.jpg
+epc-dashboard/src/assets/hope-university.jfif
+epc-dashboard/src/assets/john-moores.jfif
+epc-dashboard/src/assets/uni-liverpool.png
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.css
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.js
+
+
+==========================================
+MERGE: 65a08e21bc15d21fd16ae41a3e5fbe95d29bee2c - 2025-02-21 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+3f25a53 - 2025-02-20 - removal of main from python script
+1663589 - 2025-02-20 - V1 of the custom algorithm
+
+Files changed in this merge:
+3f25a53 - 2025-02-20
+backend/Repository/propertyRepo.py
+
+1663589 - 2025-02-20
+backend/Controller/propertyController.py
+backend/Repository/propertyRepo.py
+backend/Service/propertyService.py
+epc-dashboard/src/App.js
+epc-dashboard/src/assets/hope-university.jfif
+epc-dashboard/src/assets/john-moores.jfif
+epc-dashboard/src/assets/uni-liverpool.png
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.css
+epc-dashboard/src/customAlgorithm/CustomAlgorithm.js
+epc-dashboard/src/homePage/HomePage.js
+
+
+==========================================
+MERGE: cbb85ac83c145a5524de34dc746a5f7ed8eb0c22 - 2025-02-11 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+de3107b - 2025-02-11 - fixed changes
+eb96b53 - 2025-02-11 - Added propertyPage Graph and tidied up city selector so that its in its own component
+
+Files changed in this merge:
+de3107b - 2025-02-11
+backend/area_data.csv
+
+eb96b53 - 2025-02-11
+backend/area_data.csv
+epc-dashboard/package-lock.json
+epc-dashboard/package.json
+epc-dashboard/src/Components/propertyPage/EPCFullTable/CostComparisonGraph.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/CostComparisonGraph.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EpcSpecificInfo.module.css
+epc-dashboard/src/Components/propertyPage/propertyUtils.js
+epc-dashboard/src/homePage/CitySection.js
+epc-dashboard/src/homePage/HomePage.js
+
+
+==========================================
+MERGE: 8b88ae34d0f5bedbd9066e6d75f971cfce5eca43 - 2025-02-10 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+d4c62e7 - 2025-02-10 - Styling and layout changes for the EPCSpecificInformation Page
+
+Files changed in this merge:
+d4c62e7 - 2025-02-10
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EPCSpecificInformation.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EpcSpecificInfo.module.css
+
+
+==========================================
+MERGE: fb14b57beadad039e742baabb81b67f9ffda7aaf - 2025-02-05 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+ab32ef5 - 2025-02-05 - Added components to property Page
+11e1664 - 2025-02-03 - Personal styling changes
+
+Files changed in this merge:
+ab32ef5 - 2025-02-05
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/CostComparisonGraph.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EPCFullTable.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EPCFullTable.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EPCSpecificInformation.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/EnergyInformation.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/GeneralInformation.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable/PropertyStructureInfo.js
+epc-dashboard/src/Components/propertyPage/MapView.css
+epc-dashboard/src/Components/propertyPage/PropertyPage.css
+epc-dashboard/src/Components/propertyPage/PropertyPage.js
+
+11e1664 - 2025-02-03
+epc-dashboard/src/propertySearch/FilterComponent.css
+epc-dashboard/src/propertySearch/FilterComponent.js
+
+
+==========================================
+MERGE: 3f34cf3a0768b342015768c1cc96db6a318dc592 - 2025-01-27 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+3f98bfe - 2025-01-27 - updated propertiesservice
+98065f5 - 2025-01-27 - tidied up the filing system with the new favourite features included
+773275e - 2025-01-27 - Before Pulling
+dfdc63d - 2025-01-21 - change implemented
+cf25d65 - 2025-01-20 - Remove __pycache__ from version control and ignore it
+e8ddc16 - 2025-01-20 - Remove __pycache__ from version control and ignore it
+f1ff04f - 2025-01-17 - context Management
+
+Files changed in this merge:
+3f98bfe - 2025-01-27
+backend/Service/propertiesService.py
+
+98065f5 - 2025-01-27
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable.js
+epc-dashboard/src/Components/propertyPage/EPCGraph.js
+epc-dashboard/src/login&register/Login.js
+epc-dashboard/src/login&register/Register.js
+epc-dashboard/src/propertySearch/FavoriteStar.js
+epc-dashboard/src/propertySearch/FilterComponent.js
+epc-dashboard/src/propertySearch/PropertyList.js
+
+773275e - 2025-01-27
+epc-dashboard/README.md
+epc-dashboard/src/App.js
+epc-dashboard/src/App.test.js
+epc-dashboard/src/Components/EPCTable.js
+epc-dashboard/src/Components/PropertyCard.css
+epc-dashboard/src/Components/PropertyCard.js
+epc-dashboard/src/Components/PropertyPageTemplate.js
+epc-dashboard/src/Components/SortComponent.js
+epc-dashboard/src/Components/navBarComponent.js
+epc-dashboard/src/Components/propertyPage/EPCFullTable.css
+epc-dashboard/src/Components/propertyPage/EPCFullTable.js
+epc-dashboard/src/Components/propertyPage/EPCGraph.js
+epc-dashboard/src/Components/propertyPage/MapComponent.js
+epc-dashboard/src/Components/propertyPage/PropertyPage.js
+epc-dashboard/src/Components/utils/propertyContext.js
+epc-dashboard/src/FAQ/Checklist.css
+epc-dashboard/src/FAQ/Checklist.js
+epc-dashboard/src/FAQ/EICalculator.css
+epc-dashboard/src/FAQ/EICalculator.js
+epc-dashboard/src/FAQ/FAQ.css
+epc-dashboard/src/FAQ/FAQs.js
+epc-dashboard/src/FAQ/GlossaryPage.css
+epc-dashboard/src/FAQ/Glossarypage.js
+epc-dashboard/src/FAQ/ImpactCalculation.js
+epc-dashboard/src/FAQ/LocalFactsComponent.js
+epc-dashboard/src/FAQ/PropertyFinder.css
+epc-dashboard/src/FAQ/PropertyFinder.js
+epc-dashboard/src/FAQ/SocialMedia.js
+epc-dashboard/src/FAQ/Tooltip.css
+epc-dashboard/src/FAQ/TooltipComponent.js
+epc-dashboard/src/FAQ/TutorialMenu.css
+epc-dashboard/src/FAQ/TutorialMenu.js
+epc-dashboard/src/FAQ/Tutorials.css
+epc-dashboard/src/FAQ/Tutorials.js
+epc-dashboard/src/homePage/HomePage.css
+epc-dashboard/src/homePage/HomePage.js
+epc-dashboard/src/homePage/LanguageSelector.css
+epc-dashboard/src/homePage/LanguageSelector.js
+epc-dashboard/src/homePage/StreetViewComponent.js
+epc-dashboard/src/homePage/TopRatedPropertyCard.css
+epc-dashboard/src/homePage/TopRatedPropertyCard.js
+epc-dashboard/src/login&register/AccountOverview.css
+epc-dashboard/src/login&register/AccountOverview.js
+epc-dashboard/src/login&register/ForgotPassword.css
+epc-dashboard/src/login&register/ForgotPassword.js
+epc-dashboard/src/login&register/Login.css
+epc-dashboard/src/login&register/Login.js
+epc-dashboard/src/login&register/Register.css
+epc-dashboard/src/login&register/Register.js
+epc-dashboard/src/login&register/VerifyOtp.css
+epc-dashboard/src/login&register/VerifyOtp.js
+epc-dashboard/src/login&register/resetPassword.css
+epc-dashboard/src/login&register/resetPassword.js
+epc-dashboard/src/propertySearch/FilterComponent.css
+epc-dashboard/src/propertySearch/FilterComponent.js
+epc-dashboard/src/propertySearch/PropertyFilter.css
+epc-dashboard/src/propertySearch/PropertyList.css
+epc-dashboard/src/propertySearch/PropertyList.js
+test.txt
+
+dfdc63d - 2025-01-21
+backend/Service/propertiesService.py
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/FilterComponent.js
+epc-dashboard/src/Components/HomePage.js
+epc-dashboard/src/Components/PropertyList.js
+epc-dashboard/src/Components/propertyContext.js
+
+cf25d65 - 2025-01-20
+backend/Controller/__pycache__/propertyController.cpython-312.pyc
+backend/Service/__pycache__/loginService.cpython-312.pyc
+backend/Service/__pycache__/propertiesService.cpython-312.pyc
+backend/Service/__pycache__/registerService.cpython-312.pyc
+
+e8ddc16 - 2025-01-20
+backend/.gitignore
+
+f1ff04f - 2025-01-17
+backend/Service/__pycache__/propertiesService.cpython-312.pyc
+backend/Service/propertiesService.py
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/FilterComponent.js
+epc-dashboard/src/Components/HomePage.js
+epc-dashboard/src/Components/PropertyList.css
+epc-dashboard/src/Components/PropertyList.js
+epc-dashboard/src/Components/propertyContext.js
+
+
+==========================================
+MERGE: 22c5a39223788a16d7e839326fcead09aedf035b - 2025-01-08 - Merge branch 'Branch-CK' into 'dev'
+==========================================
+
+Your commits in this merge:
+af1e8e9 - 2025-01-06 - Frontend pageination and sorting
+31cd9f6 - 2024-11-20 - errors
+5ec4a49 - 2024-11-19 - V5
+
+Files changed in this merge:
+af1e8e9 - 2025-01-06
+backend/Controller/__pycache__/loginController.cpython-312.pyc
+backend/Controller/__pycache__/propertyController.cpython-312.pyc
+backend/Controller/__pycache__/registrationController.cpython-312.pyc
+backend/Controller/propertyController.py
+backend/Service/__pycache__/loginService.cpython-312.pyc
+backend/Service/__pycache__/propertiesService.cpython-312.pyc
+backend/Service/__pycache__/registerService.cpython-312.pyc
+backend/Service/propertiesService.py
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/FilterComponent.js
+epc-dashboard/src/Components/StreetViewComponent.js
+epc-dashboard/src/index.js
+
+31cd9f6 - 2024-11-20
+backend/Controller/__pycache__/propertyController.cpython-312.pyc
+backend/Controller/propertyController.py
+backend/main.py
+epc-dashboard/src/App.css
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/MapComponent.js
+epc-dashboard/src/Components/PropertyPage.js
+epc-dashboard/src/Components/StreetViewComponent.js
+epc-dashboard/src/Components/TopRatedPropertyCard.js
+
+5ec4a49 - 2024-11-19
+backend/Service/__pycache__/propertiesService.cpython-312.pyc
+backend/Service/propertiesService.py
+epc-dashboard/src/App.js
+epc-dashboard/src/Components/HomePage.css
+epc-dashboard/src/Components/HomePage.js
+epc-dashboard/src/Components/PropertyList.js
+epc-dashboard/src/Components/StreetViewComponent.js
+epc-dashboard/src/Components/TopRatedPropertyCard.js

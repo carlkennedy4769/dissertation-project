@@ -7,6 +7,7 @@ from flask import jsonify
 import pandas as pd
 from dotenv import load_dotenv
 import os
+import time
 from Repository import propertyRepo as repo
 import datetime
 import locale
@@ -521,6 +522,7 @@ def adjust_cost(cost, inflation_rate):
 
 
 def recommend_by_knn(user_prefs, n_neighbors=6):
+    start = time.time()
     """
     Recommends properties based on user preferences by first retrieving filtered property records
     from the database (using execute_query) and then applying a KNN algorithm on the feature matrix.
@@ -536,7 +538,7 @@ def recommend_by_knn(user_prefs, n_neighbors=6):
     }
     """
     # Retrieve filtered property records by calling the query helper.
-    all_props = repo.execute_query(user_prefs)
+    all_props = repo.get_all_properties()
     if not all_props:
         print("No properties found matching the criteria.")
         return []
@@ -584,4 +586,7 @@ def recommend_by_knn(user_prefs, n_neighbors=6):
     
     # Retrieve the recommended properties (all columns from the properties table)
     recommended = df.iloc[indices[0]].to_dict(orient='records')
+    end = time.time()
+    elapsed = end - start
+    print(f"Time taken for KNN recommendation: {elapsed:.6f} seconds")
     return recommended
