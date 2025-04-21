@@ -2,7 +2,7 @@ config:
   target: "http://localhost:5000/api"
   phases:
     - duration: 60
-      arrivalCount: 100
+      arrivalRate: 2
 
 scenarios:
   - name: "Return a list of 30 properties"
