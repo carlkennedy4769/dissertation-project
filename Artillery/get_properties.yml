@@ -1,0 +1,11 @@
+config:
+  target: "http://localhost:5000/api"
+  phases:
+    - duration: 60
+      arrivalRate: 2
+
+scenarios:
+  - name: "Return a list of 30 properties"
+    flow:
+      - get:
+          url: "/property/getPage?pt=Flat&epc=A,B&search=King&min_bedrooms=2&max_bedrooms=5&sort_by=current_energy_efficiency&order=desc&page=1&local_authority=E08000035"

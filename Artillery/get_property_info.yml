@@ -1,0 +1,11 @@
+config:
+  target: "http://localhost:5000/api"
+  phases:
+    - duration: 60
+      arrivalRate: 1
+
+scenarios:
+  - name: "Get Property Info by UPRN"
+    flow:
+      - get:
+          url: "/property/getInfo?uprn=100070582656"
