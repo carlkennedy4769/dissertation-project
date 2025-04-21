@@ -1,0 +1,15 @@
+config:
+  target: "http://localhost:5000/api"
+  phases:
+    - duration: 60
+      arrivalRate: 1
+
+scenarios:
+  - name: "Compare Multiple Properties"
+    flow:
+      - post:
+          url: "/property/compare"
+          json:
+            uprns:
+              - "72091176"
+              - "72091177"
