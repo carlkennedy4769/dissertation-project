@@ -68,6 +68,7 @@ def get_all_properties():
 
 
 def execute_query(user_prefs):
+    
     query = """
     SELECT p.*, pc.latitude AS property_lat, pc.longitude AS property_lon
     FROM properties p

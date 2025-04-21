@@ -1,0 +1,62 @@
+[
+    {
+      "uprn": "1001",
+      "address": "123 Test Street",
+      "postcode": "L1 1AA",
+      "property_type": "House",
+      "current_energy_rating": "B",
+      "number_bedrooms": "2",
+      "distance": 2.5,
+      "total_floor_area": 85,
+      "energy_consumption_current": 150,
+      "energy_cost_per_year": 950
+    },
+    {
+      "uprn": "1002",
+      "address": "456 Sample Avenue",
+      "postcode": "L2 2BB",
+      "property_type": "House", 
+      "current_energy_rating": "B",
+      "number_bedrooms": "2",
+      "distance": 3.1,
+      "total_floor_area": 92,
+      "energy_consumption_current": 165,
+      "energy_cost_per_year": 1050
+    },
+    {
+      "uprn": "1003",
+      "address": "789 Example Road",
+      "postcode": "L3 3CC",
+      "property_type": "House",
+      "current_energy_rating": "B",
+      "number_bedrooms": "2",
+      "distance": 3.8,
+      "total_floor_area": 78,
+      "energy_consumption_current": 142,
+      "energy_cost_per_year": 910
+    },
+    {
+      "uprn": "1004",
+      "address": "101 University Close",
+      "postcode": "L4 4DD",
+      "property_type": "House",
+      "current_energy_rating": "C",
+      "number_bedrooms": "2",
+      "distance": 1.2,
+      "total_floor_area": 88,
+      "energy_consumption_current": 180,
+      "energy_cost_per_year": 1100
+    },
+    {
+      "uprn": "1005",
+      "address": "202 College Lane",
+      "postcode": "L5 5EE",
+      "property_type": "House",
+      "current_energy_rating": "B",
+      "number_bedrooms": "2",
+      "distance": 4.5,
+      "total_floor_area": 95,
+      "energy_consumption_current": 155,
+      "energy_cost_per_year": 980
+    }
+  ]
