@@ -538,7 +538,7 @@ def recommend_by_knn(user_prefs, n_neighbors=6):
     }
     """
     # Retrieve filtered property records by calling the query helper.
-    all_props = repo.get_all_properties()
+    all_props = repo.execute_query(user_prefs)
     if not all_props:
         print("No properties found matching the criteria.")
         return []
