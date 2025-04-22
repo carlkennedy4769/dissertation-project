@@ -46,7 +46,7 @@ import maisonetteImg from "../assets/property types/maisonette.png";
 import { Maximize } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
-function CustomAlgorithm({ closePopUp }) {
+function CustomAlgorithm({ closePopUp, user }) {
   // Form states
   const [selectedLocalAuthority, setSelectedLocalAuthority] = useState("");
   const [selectedUniversity, setSelectedUniversity] = useState(null);
@@ -395,7 +395,7 @@ function CustomAlgorithm({ closePopUp }) {
           {recommendations.length > 0 && (
             <div className="property-cards-container">
               {recommendations.map((property, index) => (
-                <PropertyCard key={index} property={property} language="en" />
+                <PropertyCard key={index} user={user} property={property} language="en" />
               ))}
             </div>
           )}

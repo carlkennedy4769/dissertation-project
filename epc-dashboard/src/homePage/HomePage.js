@@ -10,7 +10,6 @@ import CustomAlgorithm from '../customAlgorithm/CustomAlgorithm';
 import PropertyCarousel from '../homePage/PropertyCarousel';
 import EPCSection from './EPCSection';
 import AboutUs from '../aboutUs/aboutus';
-import{ Link } from 'react-router-dom';
 
 const HomePage = ({ user, language }) => {
   const [customAlgorithmPopUp, setCustomAlgorithmPopUp] = useState(false);
@@ -19,7 +18,6 @@ const HomePage = ({ user, language }) => {
   const navigate = useNavigate();
   const location = useLocation();
   const { fetchTopRatedProperties, topRatedProperties } = useContext(PropertyContext);
-  const [showLoginPrompt, setShowLoginPrompt] = useState(false);
 
   const t = translations[language] || translations.en;
 
@@ -53,10 +51,6 @@ const HomePage = ({ user, language }) => {
     }
   }, [location, navigate]);
 
-  const closeLoginPrompt = () => {
-    setShowLoginPrompt(false);
-  };
-
   const handleInputChange = (event) => {
     setSearchTerm(event.target.value);
   };
@@ -70,12 +64,7 @@ const HomePage = ({ user, language }) => {
   };
 
   const togglePopUp = () => {
-    if (user) {
-      navigate("/custom-algorithm")
-                     
-    } else {
-      setShowLoginPrompt(true); // Show the login prompt
-    }
+    setCustomAlgorithmPopUp(!customAlgorithmPopUp);
   };
 
   const handleSearch = () => {
@@ -213,15 +202,8 @@ const HomePage = ({ user, language }) => {
               <button className="custom-algorithm-button-homepage" onClick={togglePopUp}>
                 {t.startNowButton}
               </button>
-              {showLoginPrompt && (
-                <div className="login-prompt-overlay">
-                  <div className="login-prompt">
-                    <p>Please log in to access the custom algorithm.</p>
-                    <button onClick={closeLoginPrompt}>Close</button>
-                    <button onClick={() => navigate("/login")}>Log In</button>
-                  </div>
-                </div>
-              )}
+
+              {customAlgorithmPopUp && <CustomAlgorithm closePopUp={togglePopUp} />}
             </div>
           </div>
         </div>

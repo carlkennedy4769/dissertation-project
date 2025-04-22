@@ -228,6 +228,7 @@ useEffect(() => {
                 ) : (
                   <a href = "#" 
                      className="navigation-button" 
+                     state={{ user }}
                      onClick={(e) => popUpMessageStatus(e, "Please login to find your Perfect Match")}
                   >{t.perfectMatch}
                   </a>
@@ -339,7 +340,7 @@ useEffect(() => {
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/landlord-dashboard" element={<LandlordDashboard user={user}/>} />
             <Route path="/terms" element={<TermsAndConditions />} />
-            <Route path="/custom-algorithm" element={<CustomAlgorithm />} />
+            <Route path="/custom-algorithm" element={<CustomAlgorithm user={user} />} />
           </Routes>
 
           {/* Footer */}
